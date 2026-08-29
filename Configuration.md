@@ -1,4 +1,4 @@
-# ⚙️ Configuration
+# Configuration
 
 Onlysleep's configuration is located at `plugins/Onlysleep/config.yml`. The plugin works out-of-the-box with sensible defaults, so you only need to change what you want.
 

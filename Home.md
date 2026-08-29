@@ -1,4 +1,4 @@
-# 🌙 Onlysleep
+# Onlysleep
 
 <div align="center">
 
@@ -13,7 +13,7 @@
 
 ---
 
-## ✨ Features
+## Features
 
 - **One-Player Sleep** — Default mode lets a single player skip the night
 - **Configurable Percentage** — Require any % of players to sleep (50%, 75%, 100%)
@@ -32,7 +32,7 @@
 
 ---
 
-## 📥 Quick Start
+## Quick Start
 
 1. **Download** the latest `Onlysleep-*.jar` from [Modrinth](https://modrinth.com/plugin/onlysleep), [Hangar](https://hangar.papermc.io/DemonzDevelopment/Onlysleep), or [Spigot](https://www.spigotmc.org/resources/onlysleep.12345/)
 2. **Place** it in your server's `plugins/` folder
@@ -44,7 +44,7 @@
 
 ---
 
-## 🎮 Basic Commands
+## Basic Commands
 
 | Command | Description |
 |---------|-------------|
@@ -57,7 +57,7 @@
 
 ---
 
-## 🔗 Quick Links
+## Quick Links
 
 - [Installation Guide](Installation)
 - [Configuration Reference](Configuration)
@@ -71,22 +71,22 @@
 
 ---
 
-## 📊 bStats
+## bStats
 
 This plugin uses [bStats](https://bstats.org/plugin/bukkit/OnlySleep/31415) to collect anonymous usage statistics. No personal data is collected. You can opt-out in `plugins/bstats/config.yml`.
 
-[![bStats Servers](https://bstats.org/signatures/bukkit/OnlySleep/31415.svg)](https://bstats.org/plugin/bukkit/OnlySleep/31415)
+[![bStats Servers](https://bstats.org/signatures/bukkit/OnlySleep.svg)](https://bstats.org/plugin/bukkit/OnlySleep/31415)
 
 ---
 
-## 🤝 Support
+## Support
 
 - **Issues:** [GitHub Issues](https://github.com/DemonZ-Development/Onlysleep/issues)
 - **Discord:** [Join our Discord](https://discord.gg/demonzdevelopment)
 
 ---
 
-## ❤️ Credits
+## Credits
 
 Developed by **Demonz Development** with love for the Minecraft community.
 
